@@ -2,22 +2,22 @@
   "universe": 503,
   "sessions": {
     "first": "2023-01-03",
-    "last": "2026-11-13",
-    "count": 971
+    "last": "2026-11-20",
+    "count": 976
   },
   "vendors": {
     "yahoo": {
-      "rows_received": 483412,
+      "rows_received": 485926,
       "rows_without_close": 0,
       "duplicate_rows": 0,
-      "rows_kept": 483412,
+      "rows_kept": 485926,
       "tickers": 503
     },
     "nasdaq": {
-      "rows_received": 480407,
+      "rows_received": 482912,
       "rows_without_close": 0,
       "duplicate_rows": 0,
-      "rows_kept": 480407,
+      "rows_kept": 482912,
       "tickers": 501
     }
   },
@@ -70,18 +70,18 @@
       "tickers": 11
     }
   ],
-  "days_compared": 480402,
+  "days_compared": 482906,
   "mismatch_days": 8688,
   "mismatch_tickers": 19,
   "return_conflict_days": 140,
   "yahoo_fractional_split_records": 23,
   "breaks_ending_before_fractional_split": 14,
   "breaks_with_100_plus_days": 16,
-  "volume_ratio_median": 1.000008302200083,
+  "volume_ratio_median": 1.0000082629495053,
   "clean_status": [
     {
       "status": "confirmed",
-      "rows": 471714
+      "rows": 474218
     },
     {
       "status": "offset",
@@ -89,271 +89,271 @@
     },
     {
       "status": "single_source",
-      "rows": 3010
+      "rows": 3020
     },
     {
       "status": "conflict",
       "rows": 140
     }
   ],
-  "returns_usable": 482721,
+  "returns_usable": 485235,
   "filings": {
-    "eight_ks": 17177,
-    "with_text": 17177,
-    "press_release_text": 9227,
-    "matched_to_returns": 17146
+    "eight_ks": 17299,
+    "with_text": 17299,
+    "press_release_text": 9281,
+    "matched_to_returns": 17264
   },
   "item_effects": {
-    "normal_day_abs_ar_pct": 1.2470016003074362,
-    "all_8k_abs_ar_pct": 2.7914765207367624,
+    "normal_day_abs_ar_pct": 1.248715399843586,
+    "all_8k_abs_ar_pct": 2.7860388665201605,
     "items": [
       {
         "item": "2.02",
         "name": "Earnings results",
-        "filings": 6078,
-        "mean_abs_move_pct": 4.9982542815887125,
-        "times_normal_day": 4.008218017006907,
-        "extra_move_pts": 3.5285798474796763,
+        "filings": 6091,
+        "mean_abs_move_pct": 4.9975786687842,
+        "times_normal_day": 4.002175891648487,
+        "extra_move_pts": 3.5285313243175063,
         "ci": [
-          3.2716990808408957,
-          3.785460614118457
+          3.2716753453105776,
+          3.785387303324435
         ]
       },
       {
         "item": "7.01",
         "name": "Reg FD disclosure",
-        "filings": 4188,
-        "mean_abs_move_pct": 2.7088886587325844,
-        "times_normal_day": 2.1723217180031957,
-        "extra_move_pts": 0.1789496178089255,
+        "filings": 4219,
+        "mean_abs_move_pct": 2.6989930009382634,
+        "times_normal_day": 2.161415644650766,
+        "extra_move_pts": 0.17604384000259493,
         "ci": [
-          -0.06277964243750978,
-          0.42067887805536075
+          -0.06460065777106513,
+          0.416688337776255
         ]
       },
       {
         "item": "8.01",
         "name": "Other events",
-        "filings": 3923,
-        "mean_abs_move_pct": 2.0422325164864508,
-        "times_normal_day": 1.6377144311466465,
-        "extra_move_pts": 0.2014098931350326,
+        "filings": 3968,
+        "mean_abs_move_pct": 2.046004478158422,
+        "times_normal_day": 1.6384874234871327,
+        "extra_move_pts": 0.2094066675318846,
         "ci": [
-          -0.016404005250380715,
-          0.4192237915204459
+          -0.008866215933368088,
+          0.4276795509971373
         ]
       },
       {
         "item": "1.01",
         "name": "Material agreement",
-        "filings": 1760,
-        "mean_abs_move_pct": 1.8425175427166725,
-        "times_normal_day": 1.477558282413124,
-        "extra_move_pts": 0.6864452201142701,
+        "filings": 1780,
+        "mean_abs_move_pct": 1.839960329859958,
+        "times_normal_day": 1.473482532601449,
+        "extra_move_pts": 0.6855113702249181,
         "ci": [
-          0.3388204952532036,
-          1.0340699449753366
+          0.3408610285530418,
+          1.0301617118967945
         ]
       },
       {
         "item": "5.02",
         "name": "Executive or director change",
-        "filings": 3355,
-        "mean_abs_move_pct": 1.7334589721556597,
-        "times_normal_day": 1.3901016419933159,
-        "extra_move_pts": 0.13145433277353136,
+        "filings": 3376,
+        "mean_abs_move_pct": 1.730986503938444,
+        "times_normal_day": 1.3862137875093614,
+        "extra_move_pts": 0.1304228729364149,
         "ci": [
-          -0.03373506982016028,
-          0.296643735367223
+          -0.034122938164281386,
+          0.2949686840371112
         ]
       },
       {
         "item": "5.03",
         "name": "Bylaws change",
-        "filings": 497,
-        "mean_abs_move_pct": 1.6901231404154966,
-        "times_normal_day": 1.3553496162304948,
-        "extra_move_pts": 0.06082213909103395,
+        "filings": 499,
+        "mean_abs_move_pct": 1.6876365377184444,
+        "times_normal_day": 1.3514981379502788,
+        "extra_move_pts": 0.05839252757376361,
         "ci": [
-          -0.1549239611777012,
-          0.2765682393597691
+          -0.15666613416176192,
+          0.27345118930928913
         ]
       },
       {
         "item": "1.02",
         "name": "Agreement ended",
-        "filings": 215,
-        "mean_abs_move_pct": 1.583384590463878,
-        "times_normal_day": 1.269753455066545,
-        "extra_move_pts": -0.01050152214712502,
+        "filings": 216,
+        "mean_abs_move_pct": 1.5782768160410883,
+        "times_normal_day": 1.2639203586652195,
+        "extra_move_pts": -0.012384804574192151,
         "ci": [
-          -0.27382098861729626,
-          0.2528179443230462
+          -0.2747859095471064,
+          0.2500163003987221
         ]
       },
       {
         "item": "2.03",
         "name": "New debt",
-        "filings": 1190,
-        "mean_abs_move_pct": 1.4771737801728686,
-        "times_normal_day": 1.1845805007857935,
-        "extra_move_pts": -0.6464874355359496,
+        "filings": 1204,
+        "mean_abs_move_pct": 1.4734332433753887,
+        "times_normal_day": 1.1799592153343754,
+        "extra_move_pts": -0.6495588768028489,
         "ci": [
-          -0.9583901230290879,
-          -0.3345847480428113
+          -0.9581656251137349,
+          -0.34095212849196277
         ]
       },
       {
         "item": "5.07",
         "name": "Shareholder vote results",
-        "filings": 1478,
-        "mean_abs_move_pct": 1.3252765903287733,
-        "times_normal_day": 1.0627705610017173,
-        "extra_move_pts": -0.19225925623597323,
+        "filings": 1483,
+        "mean_abs_move_pct": 1.3254453117209901,
+        "times_normal_day": 1.061447077442158,
+        "extra_move_pts": -0.19128701125252953,
         "ci": [
-          -0.36368965897900446,
-          -0.020828853492942
+          -0.362318311194019,
+          -0.020255711311040037
         ]
       }
     ],
-    "fit_n": 17146
+    "fit_n": 17264
   },
   "tone_all": {
     "item": null,
-    "filings": 17038,
-    "split_date": "2025-10-21",
+    "filings": 17154,
+    "split_date": "2025-10-23",
     "tercile_edges": [
-      -1.0126582278481013,
+      -1.0092145677928916,
       0.0
     ],
     "earlier": {
       "event_day": {
-        "spread_pct": 0.11319903661226026,
+        "spread_pct": 0.09891761469685346,
         "ci_pct": [
-          -0.09146543329366719,
-          0.3240641929834572
+          -0.1071708252232742,
+          0.311759003992637
         ],
-        "n_top": 4230,
-        "n_bottom": 3403
+        "n_top": 4256,
+        "n_bottom": 3421
       },
       "next_5_days": {
-        "spread_pct": -0.04858837643309169,
+        "spread_pct": -0.043281031689388794,
         "ci_pct": [
-          -0.23394460127750769,
-          0.14061441772046215
+          -0.23051581825015804,
+          0.1480811657455217
         ],
-        "n_top": 4230,
-        "n_bottom": 3403
+        "n_top": 4256,
+        "n_bottom": 3421
       },
       "placebo_5_days_before": {
-        "spread_pct": -0.1697644696671515,
+        "spread_pct": -0.16350992281989524,
         "ci_pct": [
-          -0.35086665443933285,
-          0.02034943401290755
+          -0.34411829056018745,
+          0.019868905595856932
         ],
-        "n_top": 4230,
-        "n_bottom": 3403
+        "n_top": 4256,
+        "n_bottom": 3421
       },
-      "rank_corr_event_day": -0.001671859420977778
+      "rank_corr_event_day": -0.0032625425925307126
     },
     "later": {
       "event_day": {
-        "spread_pct": -0.19006490628000386,
+        "spread_pct": -0.17645822502020486,
         "ci_pct": [
-          -0.4638747830969272,
-          0.09481693936736432
+          -0.4528061660124674,
+          0.08089121575812712
         ],
-        "n_top": 2937,
-        "n_bottom": 2139
+        "n_top": 2961,
+        "n_bottom": 2171
       },
       "next_5_days": {
-        "spread_pct": -0.0846575719984215,
+        "spread_pct": -0.11572865465213857,
         "ci_pct": [
-          -0.39439266930219213,
-          0.20052942025385745
+          -0.3966388713073507,
+          0.19744200957756375
         ],
-        "n_top": 2937,
-        "n_bottom": 2139
+        "n_top": 2961,
+        "n_bottom": 2171
       },
       "placebo_5_days_before": {
-        "spread_pct": -0.17888556165058725,
+        "spread_pct": -0.18835378742498265,
         "ci_pct": [
-          -0.46119350886861793,
-          0.08784158547179338
+          -0.47992578756172094,
+          0.10155644365354752
         ],
-        "n_top": 2937,
-        "n_bottom": 2139
+        "n_top": 2961,
+        "n_bottom": 2171
       },
-      "rank_corr_event_day": -0.011135312903925217
+      "rank_corr_event_day": -0.010548001303943386
     }
   },
   "tone_earnings": {
     "item": "2.02",
-    "filings": 6062,
-    "split_date": "2025-10-24",
+    "filings": 6075,
+    "split_date": "2025-10-28",
     "tercile_edges": [
-      -1.2621709340064913,
-      -0.15881418740074113
+      -1.2651265126512652,
+      -0.15847860538827258
     ],
     "earlier": {
       "event_day": {
-        "spread_pct": 0.13612664015267606,
+        "spread_pct": 0.07894154243797515,
         "ci_pct": [
-          -0.4287839690197626,
-          0.6658304298530051
+          -0.4740481158813088,
+          0.6491562483386825
         ],
-        "n_top": 1211,
-        "n_bottom": 1211
+        "n_top": 1215,
+        "n_bottom": 1215
       },
       "next_5_days": {
-        "spread_pct": -0.04769751633118079,
+        "spread_pct": -0.04268249722631059,
         "ci_pct": [
-          -0.39918625035959865,
-          0.28791959338951206
+          -0.382071592835085,
+          0.30594869782473305
         ],
-        "n_top": 1211,
-        "n_bottom": 1211
+        "n_top": 1215,
+        "n_bottom": 1215
       },
       "placebo_5_days_before": {
-        "spread_pct": 0.12290307755534445,
+        "spread_pct": 0.10504041601510557,
         "ci_pct": [
-          -0.1684243128892699,
-          0.41141058428317345
+          -0.17288857491797618,
+          0.3996566136509758
         ],
-        "n_top": 1211,
-        "n_bottom": 1211
+        "n_top": 1215,
+        "n_bottom": 1215
       },
-      "rank_corr_event_day": -0.002681503640362568
+      "rank_corr_event_day": -0.005428628364496774
     },
     "later": {
       "event_day": {
-        "spread_pct": -0.3030919071536332,
+        "spread_pct": -0.2327496643494008,
         "ci_pct": [
-          -0.9807838990229705,
-          0.40189613526763945
+          -0.9615500818774532,
+          0.5048031422263906
         ],
-        "n_top": 848,
-        "n_bottom": 768
+        "n_top": 852,
+        "n_bottom": 759
       },
       "next_5_days": {
-        "spread_pct": -0.24590033358826033,
+        "spread_pct": -0.25846878409991425,
         "ci_pct": [
-          -0.7837474759309123,
-          0.25451530692750385
+          -0.7827644867090313,
+          0.2545162899716893
         ],
-        "n_top": 848,
-        "n_bottom": 768
+        "n_top": 852,
+        "n_bottom": 759
       },
       "placebo_5_days_before": {
-        "spread_pct": -0.28954642486054155,
+        "spread_pct": -0.2691180993723036,
         "ci_pct": [
-          -0.7759061298201875,
-          0.1727853322123945
+          -0.7119362487925168,
+          0.18562979453689377
         ],
-        "n_top": 848,
-        "n_bottom": 768
+        "n_top": 852,
+        "n_bottom": 759
       },
-      "rank_corr_event_day": 0.0016268619100604084
+      "rank_corr_event_day": 0.004726242926525942
     }
   }
 }
