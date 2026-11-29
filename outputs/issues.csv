@@ -57,6 +57,7 @@ MRNA,2026-08-20,return_outlier,yahoo
 MRVL,2023-05-26,return_outlier,yahoo
 MRVL,2026-06-02,return_outlier,yahoo
 NOW,2026-10-29,return_outlier,yahoo
+NVDA,2026-11-23,return_outlier,yahoo
 OKTA,2026-05-29,return_outlier,yahoo
 OKTA,2026-08-27,return_outlier,yahoo
 ON,2026-06-26,return_outlier,yahoo
@@ -635,6 +636,7 @@ NKE,2023-06-05,ohlc_inconsistent,nasdaq
 NOC,2023-06-05,ohlc_inconsistent,nasdaq
 NOW,2026-10-29,return_outlier,nasdaq
 NSC,2023-06-05,ohlc_inconsistent,nasdaq
+NVDA,2026-11-23,return_outlier,nasdaq
 OKE,2023-06-05,ohlc_inconsistent,nasdaq
 OKTA,2026-05-29,return_outlier,nasdaq
 OKTA,2026-08-27,return_outlier,nasdaq
